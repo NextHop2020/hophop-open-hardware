@@ -11,6 +11,10 @@ Items
 
   Status: Boards built and are being tested.
 
+* [Grasshopper Cerberus](./grasshopper-cerberus/README.md)
+
+  Status: Working on the last issues on the schematic before routing.
+
 Branding
 --------
 
